@@ -1,0 +1,48 @@
+{
+  "name": "cybermod-manager",
+  "version": "0.1.0",
+  "description": "轻量级赛博朋克风格 Mod 管理器",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && electron-builder",
+    "build:win": "tsc && vite build && electron-builder --win portable",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mod",
+    "manager",
+    "cyberpunk",
+    "nexus"
+  ],
+  "author": "CyberMod Team",
+  "license": "MIT",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.3",
+    "adm-zip": "^0.5.17",
+    "autoprefixer": "^10.5.2",
+    "lowdb": "^7.0.1",
+    "node-stream-zip": "^1.15.0",
+    "postcss": "^8.5.15",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^6.0.3",
+    "uuid": "^14.0.1",
+    "vite": "^8.1.0",
+    "vite-plugin-electron": "^1.1.0",
+    "winreg": "^1.2.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.0.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@types/uuid": "^10.0.0",
+    "@types/winreg": "^1.2.36",
+    "electron": "^30.5.1",
+    "electron-builder": "^26.15.3"
+  }
+}
